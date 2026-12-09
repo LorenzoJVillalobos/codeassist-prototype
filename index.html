@@ -166,8 +166,8 @@ function verification(ref) {
   return `<section class="verification" aria-label="Verification steps"><h3 class="verify-title">Before you cite this reference</h3><ol class="verify">
     <li><strong>Confirm the adopted edition</strong><p>${subject} with the building department responsible for the project. Confirm whether the ${html(ref.edition+' '+ref.code)} applies.</p></li>
     <li><strong>Check local amendments</strong><p>Use that department’s adoption or amendment documents to see whether they change ${html(ref.section)}.</p></li>
-    <li><strong>Read the publisher’s text</strong><p>Open the official library, select the edition, and look up ${html(ref.section)}. The link opens the library’s starting page.</p></li></ol>
-    <a href="${html(ref.url)}" target="_blank" rel="noopener noreferrer" class="btn button-link">Open publisher library ↗</a></section>`;
+    <li><strong>Read the publisher’s text</strong><p>Open the official library, select the edition, and look up ${html(ref.section)}. The link opens the library’s starting page in a new tab.</p></li></ol>
+    <a href="${html(ref.url)}" target="_blank" rel="noopener noreferrer" class="btn button-link" aria-label="Open publisher library (opens in a new tab)">Open publisher library</a></section>`;
 }
 function detail() {
   const ref = getRef(state.id);
